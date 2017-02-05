@@ -1,1 +1,2 @@
-Welcome to the DUEL-LINKS wiki!
+個人的にまとめていくデュエルリンクスwikiです！
+Githubのアカウントがあれば編集できるのでみんなどんどん編集してくれ～～～
